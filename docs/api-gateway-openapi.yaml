@@ -1,0 +1,472 @@
+openapi: "3.0.1"
+info:
+  title: "APIGATE-VIDASALUD"
+  description: "VidaSalud: API Gateway (HTTP API) con autorizador JWT de Entra ID. Todas las rutas apuntan al BFF."
+  version: "2026-12-08"
+servers:
+- url: "https://0idhexle67.execute-api.us-east-1.amazonaws.com/{basePath}"
+  variables:
+    basePath:
+      default: ""
+paths:
+  /api/bff/appointments:
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    post:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/appointments/{id}:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    delete:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/appointments/{id}/status:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/appointments/{id}/status"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/services:
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/services"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    post:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/services"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/services/{id}:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/services/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/services/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    delete:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/services/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/boxes:
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/boxes"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    post:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/boxes"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/boxes/{id}:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/boxes/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/boxes/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    delete:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/boxes/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/slots:
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    post:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/slots/{id}:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+    delete:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots/{id}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/slots/{id}/reserve:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots/{id}/reserve"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/catalog/slots/{id}/release:
+    parameters:
+    - name: "id"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    put:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/catalog/slots/{id}/release"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/audit/{proxy+}:
+    parameters:
+    - name: "proxy+"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/audit/{proxy}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/report/{proxy+}:
+    parameters:
+    - name: "proxy+"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    get:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/report/{proxy}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/kafka/{proxy+}:
+    parameters:
+    - name: "proxy+"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    x-amazon-apigateway-any-method:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/kafka/{proxy}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+  /api/bff/mq/{proxy+}:
+    parameters:
+    - name: "proxy+"
+      in: "path"
+      required: true
+      schema:
+        type: "string"
+    x-amazon-apigateway-any-method:
+      responses:
+        default:
+          description: "Respuesta del BFF"
+      security:
+      - vidasalud-JWT-autorizer: []
+      x-amazon-apigateway-integration:
+        payloadFormatVersion: "1.0"
+        type: "http_proxy"
+        httpMethod: "ANY"
+        uri: "http://13.216.187.11:8080/api/bff/mq/{proxy}"
+        connectionType: "INTERNET"
+        timeoutInMillis: 30000
+components:
+  securitySchemes:
+    vidasalud-JWT-autorizer:
+      type: "oauth2"
+      flows: {}
+      x-amazon-apigateway-authorizer:
+        identitySource: "$request.header.Authorization"
+        jwtConfiguration:
+          audience:
+          - "964063ab-9c14-41ca-9ecb-9b6d3891e750"
+          issuer: "https://login.microsoftonline.com/990d84ca-63d0-44d9-89f7-3515a5520b0c/v2.0"
+        type: "jwt"
+x-amazon-apigateway-cors:
+  allowMethods:
+  - "DELETE"
+  - "GET"
+  - "OPTIONS"
+  - "PATCH"
+  - "POST"
+  - "PUT"
+  allowHeaders:
+  - "accept"
+  - "authorization"
+  - "content-type"
+  maxAge: 0
+  allowCredentials: true
+  allowOrigins:
+  - "https://44.196.114.181.sslip.io"
+x-amazon-apigateway-importexport-version: "1.0"
